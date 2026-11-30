@@ -27,7 +27,8 @@ const UI = {
         this.btnDiceClose2 = document.getElementById("btnDiceClose2");
         this.btnDiceRoll = document.getElementById("btnDiceRoll");
         this.diceCube = document.getElementById("diceCube");
-
+        this.btnNewGame = document.getElementById("btnNewGame");
+        
         this.timerPanel = document.getElementById("timerPanel");
         this.timerDisplay = document.getElementById("timerDisplay");
         this.timerMinutes = document.getElementById("timerMinutes");
@@ -46,6 +47,10 @@ const UI = {
         // VISIBILITÀ MENU
         //==============================
 
+        if (!Config.MENU.NUOVA_PARTITA ) {
+            this.btnNewGame.style.display = "none";
+        }
+        
         if (!Config.MENU.TIMER ) {
             this.btnTimer.style.display = "none";
         }

@@ -12,9 +12,9 @@ const Config = {
         CONF_CASELLE: false,
         VEDI_NUMERI: false,
         EXP_JSON: false,
-        NUOVA_PARTITA: true,
+        NUOVA_PARTITA: false,
         TIMER: true,
-        DADO: true,        
+        DADO: false,        
         FULLVIDEO: true
     },
 
